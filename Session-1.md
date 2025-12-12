@@ -31,4 +31,6 @@
 - intervals 
 - set `A={7a+3b : a,b ∈ Z}`
 
-
+#### Exercises:
+- Page 7,8 → Exercises for section 1.1
+  - **Section D is important**
