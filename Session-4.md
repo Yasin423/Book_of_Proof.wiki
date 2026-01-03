@@ -4,11 +4,11 @@
   - P({empty set})
   - P({a}) X P({empty set})
   - power set of infinite sets
-  - Power set of R^2
+  - Power set of R<sup>2</sup>
 
 - think about:
-  - P(P(R^2))
-  - P(P(R^3))
+  - P(P(R<sup>2</sup>))
+  - P(P(R<sup>3</sup>))
 
 ---
 **Exercise:**
