@@ -1,3 +1,5 @@
+The maximum score is 70.
+
 | Participant              | Score |
 |--------------------------|-------|
 | Habib Rahmani            | 65    |
